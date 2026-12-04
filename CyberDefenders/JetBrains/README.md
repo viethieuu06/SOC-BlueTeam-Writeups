@@ -305,28 +305,3 @@ This is an attempt to access the Docker host's filesystem. The request screensho
 ```text
 docker run --rm -it -v /:/host ubuntu chroot /host
 ```
-
-## Lessons Learned
-
-- **Begin broadly, then refine the filter.** Discover a filename or endpoint in the evidence before using it as a search term.
-- **Apply display filters explicitly.** A green filter bar indicates valid syntax; pressing Enter applies it.
-- **Distinguish requests from responses.** Requests contain submitted credentials, uploads, and commands; responses provide results or errors.
-- **Search the correct stream.** The Find field in Follow Stream searches only that connection, not the entire capture.
-- **Inspect POST bodies.** Filtering only the URI for a command parameter can miss commands carried in form data.
-- **Separate account creation from authentication.** A successful user-creation response does not independently prove a later Basic Authentication login.
-- **Use timestamps consistently.** Record the time zone, find the earliest relevant request, and distinguish packet timestamps from HTTP response dates.
-- **Separate reads from writes.** Reading a credentials file reveals its current content; the write operation identifies the replacement values.
-- **Match explanations to the evidence.** Application version, image name, mount point, and ATT&CK hierarchy must agree with the screenshots.
-- **Keep outcome claims proportional to the evidence.** A submitted command establishes an attempted action; its result requires additional evidence.
-
-## References
-
-1. [CyberDefenders — JetBrains Lab](https://cyberdefenders.org/blueteam-ctf-challenges/jetbrains/)
-2. [JetBrains — TeamCity security advisory for CVE-2024-27198 and CVE-2024-27199](https://blog.jetbrains.com/teamcity/2024/03/additional-critical-security-issues-affecting-teamcity-on-premises-cve-2024-27198-and-cve-2024-27199-update-to-2023-11-4-now/)
-3. [Rapid7 — Technical analysis of CVE-2024-27198](https://www.rapid7.com/blog/post/ra-cve-2024-27198-analysis/)
-4. [NVD — CVE-2024-27198](https://nvd.nist.gov/vuln/detail/CVE-2024-27198)
-5. [Wireshark — HTTP display filter reference](https://www.wireshark.org/docs/dfref/h/http.html)
-6. [Wireshark — Following protocol streams](https://www.wireshark.org/docs/wsug_html_chunked/ChAdvFollowStreamSection.html)
-7. [Wireshark — Time display formats](https://www.wireshark.org/docs/wsug_html_chunked/ChWorkTimeFormatsSection.html)
-8. [MITRE ATT&CK — Stored Data Manipulation](https://attack.mitre.org/techniques/T1565/001/)
-9. [Docker — docker container run](https://docs.docker.com/reference/cli/docker/container/run/)
