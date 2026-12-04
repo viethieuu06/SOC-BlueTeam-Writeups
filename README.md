@@ -59,17 +59,6 @@ Directories and links will be added as their content becomes available.
 
 ---
 
-## 🧪 Lab Progress
-
-| Lab | Platform | Topic | Status |
-| --- | --- | --- | --- |
-| [JetBrains](CyberDefenders/JetBrains/README.md) | CyberDefenders | Network Forensics | Completed |
-| CAPA: The Basics | TryHackMe | Malware Analysis Fundamentals | In Progress |
-| Web Investigation | CyberDefenders | Network Forensics | Planned |
-
-Completed writeups are linked above. Additional links will be added as new articles are ready.
-
----
 
 ## 📝 Writeup Approach
 
