@@ -59,6 +59,17 @@ Directories and links will be added as their content becomes available.
 
 ---
 
+## 🧪 Lab Progress
+
+| Lab | Platform | Topic | Status |
+| --- | --- | --- | --- |
+| CAPA: The Basics | TryHackMe | Malware Analysis Fundamentals | In Progress |
+| Web Investigation | CyberDefenders | Network Forensics | Planned |
+
+Writeup links will be added when the corresponding articles are ready.
+
+---
+
 ## 📝 Writeup Approach
 
 I aim to document the following steps where relevant to each lab:
