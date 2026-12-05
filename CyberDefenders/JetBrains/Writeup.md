@@ -6,7 +6,7 @@
 - **Status:** Completed
 - **Evidence:** `Capture.pcap`
 - **Time zone:** UTC unless otherwise stated
-https://cyberdefenders.org/blueteam-ctf-challenges/jetbrains/
+- **Link:** https://cyberdefenders.org/blueteam-ctf-challenges/jetbrains/
 ## Scenario
 
 An attacker exploited a JetBrains TeamCity server, uploaded a plugin containing a JSP webshell, and used it to issue commands. This investigation follows the network evidence to identify the source, determine the vulnerable service version, and reconstruct the subsequent activity.
